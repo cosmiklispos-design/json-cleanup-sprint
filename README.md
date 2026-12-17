@@ -11,3 +11,5 @@ and writes the JSON array to stdout.
 
 Run: `python3 main.py`, then `node entry.txt < input.json` (save it as
 `.mjs` if your Node needs the extension for ES modules).
+
+Entry for [make.fun bounty](https://make.fun/bounty/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88).
